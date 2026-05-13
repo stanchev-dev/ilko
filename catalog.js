@@ -46,8 +46,10 @@ function updateBasketDropdown() {
 }
 
 // Добавяне на артикул в количката с име и цена
-function addToCart(itemName, itemPrice) {
-  basketItems.push({ name: itemName, price: itemPrice });
+function addToCart(itemName, itemPrice, btn) {
+  const qty = Number(btn.previousElementSibling.value);
+  if (qty < 1 || qty > 10) return alert("Недостатъчно количество");
+  for (let i = 0; i < qty; i++) basketItems.push({ name: itemName, price: itemPrice });
   updateBasketCounter();
   updateBasketDropdown();
 }
