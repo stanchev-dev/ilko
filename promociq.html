@@ -599,7 +599,7 @@ body > .main-content {
         label.className = "discount-label";
         label.innerText = `СУПЕР НАМАЛЕНИЕ ${discount * 100}%`;
 
-        let priceTag = card.querySelector("p");
+        let priceTag = card.querySelectorAll("p")[2];
         priceTag.innerHTML = `<span class='old-price'>${price.toFixed(2)} €.</span> ${discountedPrice} €.`;
 
         card.prepend(label);
@@ -614,59 +614,65 @@ window.onload = applyDiscounts;
                 
                 <img src="Photos/snimka16.jpg" alt="Men Item 1">
                 
-                <p>Гел за кожа</p>
-                <p>Гел за кожа</p>
-                <button onClick="addToCart('Волейболна мрежа със сет – Mikasa', 77.39)">Добави в количката</button>
+                                    <p class="article-number">Артикулен номер: PROMO-001</p>
+<p>Гел за кожа</p>
+                <p>Гел за кожа</p>                    <input class="quantity-input" type="number" min="1" max="10" value="1">
+<button onClick="addToCart('Волейболна мрежа със сет – Mikasa', 77.39, this)">Добави в количката</button>
             </div>
             
             <div class="card men" data-name="Men's Item 2" data-price="50.79" data-category="men">
                 <img src="Photos/snimka17.jpg" alt="Men Item 2">
-                <p>Гел за подмишници</p>
-                <p>Гел за подмишници</p>
-
-                <button onClick="addToCart('Мъжки волейболни шорти – Errea', 25.39)">Добави в количката</button>
+                                    <p class="article-number">Артикулен номер: PROMO-002</p>
+<p>Гел за подмишници</p>
+                <p>Гел за подмишници</p>                    <input class="quantity-input" type="number" min="1" max="10" value="1">
+<button onClick="addToCart('Мъжки волейболни шорти – Errea', 25.39, this)">Добави в количката</button>
             </div>
             <div class="card men" data-name="Men's Item 3" data-price="152.79" data-category="men">
                 <img src="Photos/snimka18.jpg" alt="Men Item 3">
-                <p>Био продукт за жени</p>
-                <p>Био продукт за жени</p>
-                <button onClick="addToCart('Волейболна топка – Mikasa MSN78', 76.39)">Добави в количката</button>
+                                    <p class="article-number">Артикулен номер: PROMO-003</p>
+<p>Био продукт за жени</p>
+                <p>Био продукт за жени</p>                    <input class="quantity-input" type="number" min="1" max="10" value="1">
+<button onClick="addToCart('Волейболна топка – Mikasa MSN78', 76.39, this)">Добави в количката</button>
             </div>
             
             <div class="card men" data-name="Men's Item 4" data-price="139.79" data-category="men">
                 <img  src="Photos/snimka19.jpg" alt="Men Item 4">
-                <p>шампоан за коса "</p>
-                <p>шампоан за коса</p>
-                
-                <button onClick="addToCart('Волейболна топка Wilson Cast Away', 69.89)">Добави в количката</button>
+                                    <p class="article-number">Артикулен номер: PROMO-004</p>
+<p>шампоан за коса "</p>
+                <p>шампоан за коса</p>                    <input class="quantity-input" type="number" min="1" max="10" value="1">
+<button onClick="addToCart('Волейболна топка Wilson Cast Away', 69.89, this)">Добави в количката</button>
             </div>
             
             <div class="card women" data-name="Women's Item 1" data-price="226.19" data-category="women">
                 <img src="Photos/snimka20.jpg" alt="Women Item 1">
-                <p>Гел за тяло</p>
-                <p>Гел за тяло</p>
-                <button onClick="addToCart('Дамски волейболни обувки – Nike', 147.02)">Добави в количката</button>
+                                    <p class="article-number">Артикулен номер: PROMO-005</p>
+<p>Гел за тяло</p>
+                <p>Гел за тяло</p>                    <input class="quantity-input" type="number" min="1" max="10" value="1">
+<button onClick="addToCart('Дамски волейболни обувки – Nike', 147.02, this)">Добави в количката</button>
             </div>
             
             <div class="card kids" data-name="Kid's Item 1" data-price="40.39" data-category="kids">
                 <img src="Photos/snimka21.jpg" alt="Kid Item 1">
-                <p>Мъжки гел за тяло</p>
-                <p>Мъжки гел за тяло</p>
-                <button onClick="addToCart('Мъжка волейболна тениска – Errea', 32.31)">Добави в количката</button>
+                                    <p class="article-number">Артикулен номер: PROMO-006</p>
+<p>Мъжки гел за тяло</p>
+                <p>Мъжки гел за тяло</p>                    <input class="quantity-input" type="number" min="1" max="10" value="1">
+<button onClick="addToCart('Мъжка волейболна тениска – Errea', 32.31, this)">Добави в количката</button>
             </div>
 
             <div class="card kids" data-name="Kid's Item 1" data-price="16.39" data-category="kids">
                 <img src="Photos/snimka22.jpg" alt="Kid Item 1">
-                <p>Нивея за подмишници мъже</p>
-                <p>Нивея за подмишници мъже</p>
-                <button onClick="addToCart('Треньорска тактическа дъска за волейбол', 13.11)">Добави в количката</button>
+                                    <p class="article-number">Артикулен номер: PROMO-007</p>
+<p>Нивея за подмишници мъже</p>
+                <p>Нивея за подмишници мъже</p>                    <input class="quantity-input" type="number" min="1" max="10" value="1">
+<button onClick="addToCart('Треньорска тактическа дъска за волейбол', 13.11, this)">Добави в количката</button>
             </div>
 
             <div class="card kids" data-name="Kid's Item 1" data-price="60.39" data-category="kids">
                 <img src="Photos/snimka23.jpg" alt="Kid Item 1">
-                <p>Гел за деца (кожа)</p>
-                <p>Гел за деца (кожа)</p>
-                <button onClick="addToCart('Волейболна мешка – Errea', 48.31)">Добави в количката</button>
+                                    <p class="article-number">Артикулен номер: PROMO-008</p>
+<p>Гел за деца (кожа)</p>
+                <p>Гел за деца (кожа)</p>                    <input class="quantity-input" type="number" min="1" max="10" value="1">
+<button onClick="addToCart('Волейболна мешка – Errea', 48.31, this)">Добави в количката</button>
             </div>
         </div>
         

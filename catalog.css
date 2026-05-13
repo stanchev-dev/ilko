@@ -532,3 +532,17 @@ body>.main-content {
     background-color: white;
     /* Match lighter background */
 }
+.article-number {
+    font-size: 14px;
+    font-weight: normal;
+    color: #345b91;
+}
+
+.card .quantity-input {
+    display: block;
+    width: 70px;
+    margin: 10px auto 0;
+    border: 1px solid #345b91;
+    border-radius: 5px;
+    padding: 5px;
+}
