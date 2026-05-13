@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volleyball Accessories</title>
+    <link rel="stylesheet" href="Photos/ds.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            
+            <h1 class="logo-t">LUSI ART</h1>
+            <div class="hamburger" onClick="toggleMenu()">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+            <div class="menu">
+                <a href="ds.html">Начало</a>
+                <div class="dropdown">
+                    <a href="catalog.html">Каталог</a>
+                    <div class="dropdown-content">
+                        <a href="sales.html">Продажби</a>
+                        <a href="promociq.html">Промоции</a>
+                    </div>
+                </div>
+                <a href="author.html">Автор</a>
+                <a href="contact.html">Контакти</a>
+            </div>
+            <div class="shopping-basket">
+                <div class="basket-icon" onClick="toggleBasket()">
+                  🛒 <!-- Replace with your preferred icon -->
+                  <span class="basket-counter">0</span> <!-- Counter for items -->
+                </div>
+                <div class="basket-dropdown" id="basketDropdown">
+                  <p>Кошницата е празна.</p> <!-- Default message -->
+                 <a href="form.html"><button onClick="goToBasket()">Към количката</button> <!-- Button to redirect --></a> 
+                </div>
+              </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <a href="catalog.html" class="cta-button">Пазарувай сега</a>
+        <img src="Photos/studio_Pa_by_Iv_Ar_web-1.jpg" alt="Volleyball image">
+    </main>
+    <div class="bariera">
+        
+    </div>
+
+    <section class="delivery-categories">
+        <div class="categories">
+            <a href="catalog.html?category=men" class="categoryI">
+                <h2>МЪЖЕ</h2>
+            </a>
+            <a href="catalog.html?category=women" class="categoryII">
+                <h2>ЖЕНИ</h2>
+            </a>
+            <a href="catalog.html?category=kids" class="categoryIII">
+                <h2>ДЕЦА</h2>
+            </a>
+        </div>
+    </section>
+    
+    
+    
+
+
+    
+
+
+    <div class="logoII">
+        <h1 align="center">LUSI ART</h1>
+    </div>
+
+
+
+
+
+    <div class="reviews-container">
+        <div class="review-card">
+            <p class="review-text">"Много добър екип "</p>
+            <p class="review-author">- Керем К.</p>
+        </div>
+        <div class="review-card">
+            <p class="review-text">"Най добрите в града "</p>
+            <p class="review-author">- Стефан Л.</p>
+        </div>
+        <div class="review-card">
+            <p class="review-text">"обичам екипа "</p>
+            <p class="review-author">- Дара Н.</p>
+        </div>
+        <div class="review-card">
+            <p class="review-text">"най-добрите процедури, препоръчвам с две ръце"</p>
+            <p class="review-author">- Щелян Г.</p>
+        </div>
+        <div class="review-card">
+            <p class="review-text">"Много съм впечатлен от продуктите които се използват"</p>
+            <p class="review-author">- Борис Ж.</p>
+        </div>
+        <div class="review-card">
+            <p class="review-text">"най-добрите продукти."</p>
+            <p class="review-author">- Васил Ф.</p>
+        </div>
+    </div>
+
+    
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>За нас</h3>
+                <p>Ние сме екип от козметички, посветени на предоставянето на висококачествени аксесоари за всеки клиент.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Връзки с нас</h3>
+                <ul>
+                    <li><a href="#">Контакт</a></li>
+                    <li><a href="#">Формуляр поправка на продукт</a></li>
+                    <li><a href="#">Формуляр връщане на продукт</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Последвайте ни</h3>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><img src="https://img.icons8.com/ios-filled/50/ffffff/facebook--v1.png" alt="Facebook Icon"></a>
+                    <a href="#" aria-label="Twitter"><img src="https://img.icons8.com/ios-filled/50/ffffff/twitter-squared.png" alt="Twitter Icon"></a>
+                    <a href="#" aria-label="Instagram"><img src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new.png" alt="Instagram Icon"></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Абонирай се за нюзлетъра</h3>
+                <form id="subscribe-form" class="subscribe-form">
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+                <p class="subscription-message" id="subscription-message"></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+       
+        </div>
+    </footer>
+
+    <script src="Photos/ds.js"></script>
+</body>
+</html>

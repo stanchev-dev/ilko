@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volleyball Catalog</title>
+    <link rel="stylesheet" href="Photos/catalog.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar">
+            
+            <h1 class="logo-t">LUSI ART</h1>
+            <div class="hamburger" onClick="toggleMenu()">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+            <div class="menu">
+                <a href="ds.html">Начало</a>
+                <div class="dropdown">
+                    <a href="catalog.html">Каталог</a>
+                    <div class="dropdown-content">
+                        <a href="sales.html">Продажби</a>
+                        <a href="promociq.html">Промоции</a>
+                    </div>
+                </div>
+                <a href="author.html">Автор</a>
+                <a href="contact.html">Контакти</a>
+            </div>
+            <div class="shopping-basket">
+                <div class="basket-icon" onClick="toggleBasket()">
+                  🛒 <!-- Replace with your preferred icon -->
+                  <span class="basket-counter">0</span> <!-- Counter for items -->
+                </div>
+                <div class="basket-dropdown" id="basketDropdown">
+                  <p>Кошницата е празна.</p> <!-- Default message -->
+                 <a href="form.html"><button onClick="goToBasket()">Към количката</button> <!-- Button to redirect --></a> 
+                </div>
+              </div>
+        </nav>
+    </header>
+    <div class="content-wrapper">
+        
+        <!-- Stripe under the navbar -->
+        <div class="stripe">
+            <p>Открийте топ оферти за волейболна екипировка и аксесоари – качество на страхотни цени!</p>
+        </div>
+
+        <div class="filter">
+            <label><input type="checkbox" class="filter-option" value="men"> Мъже</label>
+            <label><input type="checkbox" class="filter-option" value="women"> Жени</label>
+            <label><input type="checkbox" class="filter-option" value="kids"> Деца</label>
+           
+        </div>
+        
+        <div class="catalog">
+            <div class="catalog">
+        
+                <div class="card men" data-name="Men's Item 1" data-price="199.99" data-category="men">
+                    <img src="Photos/snimka4.jpg" alt="Men Item 1">
+                    <p>Крем балсам </p>
+                    <p>199.99 €.</p>
+                    <button onClick="addToCart('Волейболни обувки', 199.99)">Добави в количката</button>
+                </div>
+                <div class="card men" data-name="Men's Item 2" data-price="19.99"data-category="men">
+                    <img src="Photos/snimka5.jpg" alt="Men Item 2">
+                    <p>Гел за коса </p>
+                    <p>19.99 €.</p>
+                    <button onClick="addToCart('Тениска HUMMELS', 19.99)">Добави в количката</button>
+                </div>
+                <div class="card men" data-name="Men's Item 3" data-price="30.39"data-category="men">
+                    <img src="Photos/snimka6.jpg" alt="Men Item 3">
+                    <p>Душ гел и балсам за кожа</p>
+                    <p>30.39 €.</p>
+                    <button onClick="addToCart('Панталони KAPPA', 30.39)">Добави в количката</button>
+                </div>
+                <div class="card men" data-name="Men's Item 4" data-price="15.59"data-category="men">
+                    <img src="Photos/snimka7.jpg" alt="Men Item 4">
+                    <p>NATURAL</p>
+                    <p>15.59 €.</p>
+                    <button onClick="addToCart('Наколенка ADDIDAS', 15.59)">Добави в количката</button>
+                </div>
+                
+                <div class="card women" data-name="Women's Item 1" data-price="30.59"data-category="women">
+                    <img src="Photos/snimka8.jpg" alt="Women Item 1">
+                    <p>Шампоан за коса </p>
+                    <p>30.59 €.</p>
+                    <button onClick="addToCart('Къси панталони',30.59)">Добави в количката</button>
+                </div>
+                <div class="card women" data-name="Women's Item 2" data-price="25.69 "data-category="women">
+                    <img src="Photos/snimka9.jpg" alt="Women Item 2">
+                    <p>TERMO</p>
+                    <p>25.69 €.</p>
+                    <button onClick="addToCart('Rashguard', 25.69 )">Добави в количката</button>
+                </div>
+                <div class="card women" data-name="Women's Item 3" data-price="169.99 "data-category="women">
+                    <img src="Photos/snimka10.jpg" alt="Women Item 3">
+                    <p>Женски гел</p>
+                    <p>169.99 €.</p>
+                    <button onClick="addToCart('Женски обувки', 169.99 )">Добави в количката</button>
+                </div>
+                <div class="card women" data-name="Women's Item 4" data-price="15.69"data-category="women">
+                    <img src="Photos/snimka11.jpg" alt="Women Item 4">
+                    <p>Комплект кремове</p>
+                    <p>15.69 €.</p>
+                    <button onClick="addToCart('Спортен ръкав ERREA', 15.69)">Добави в количката</button>
+                   
+                </div>
+                    
+                
+                <div class="card kids" data-name="Kid's Item 1" data-price="149.99"data-category="kids">
+                    <img src="Photos/snimka12.jpg" alt="Kid Item 1">
+                    <p>Боя за коса </p>
+                    <p>149.99 €.</p>
+                    <button onClick="addToCart('Обувки UNISEX', 149.99)">Добави в количката</button>
+                </div>
+                <div class="card kids" data-name="Kid's Item 2" data-price="9.99"data-category="kids">
+                    <img src="Photos/snimka13.jpg" alt="Kid Item 2">
+                    <p>Балсам за лице</p>
+                    <p>9.99 €.</p>
+                    <button onClick="addToCart('Детска тениска', 9.99)">Добави в количката</button>
+                </div>
+                <div class="card kids" data-name="Kid's Item 3" data-price="19.99"data-category="kids">
+                    <img src="Photos/snimka14.jpg" alt="Kid Item 3">
+                    <p>Комплект за жени</p>
+                    <p>19.99 €.</p>
+                    <button onClick="addToCart('Детски шорти', 19.99)">Добави в количката</button>
+                </div>
+                <div class="card kids" data-name="Kid's Item 4" data-price="5.99"data-category="kids">
+                    <img src="Photos/snimka15.jpg" alt="Kid Item 4">
+                    <p>комплект за лице</p>
+                    <p>5.99 €.</p>
+                    <button onClick="addToCart('Детски наколенки ERREA', 5.99)">Добави в количката</button>
+                </div>
+    
+
+            
+        </div>
+        
+        <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // Function to handle the filtering logic
+            function filterCatalog() {
+                // Get all the checked checkboxes
+                const selectedCategories = Array.from(document.querySelectorAll('.filter-option:checked'))
+                                                 .map(checkbox => checkbox.value);
+        
+                // Get all the cards in the catalog
+                const catalogItems = document.querySelectorAll('.catalog .card');
+        
+                // Loop through each catalog item and hide/show based on the selected categories
+                catalogItems.forEach(item => {
+                    const itemCategory = item.getAttribute('data-category');
+                    if (selectedCategories.length === 0 || selectedCategories.includes(itemCategory)) {
+                        item.style.display = 'block'; // Show item
+                    } else {
+                        item.style.display = 'none'; // Hide item
+                    }
+                });
+            }
+        
+            // Listen for checkbox changes to trigger the filter function
+            document.querySelectorAll('.filter-option').forEach(checkbox => {
+                checkbox.addEventListener('change', filterCatalog);
+            });
+        
+            // Pre-select the correct category based on URL parameters
+            const urlParams = new URLSearchParams(window.location.search);
+            const category = urlParams.get('category');
+            
+            if (category) {
+                const checkbox = document.querySelector(`.filter-option[value="${category}"]`);
+                if (checkbox) {
+                    checkbox.checked = true; // Pre-select based on the URL
+                }
+            }
+        
+            // Trigger the filter function on page load (in case any filters are pre-selected)
+            filterCatalog();
+        });
+        </script>
+        
+        
+        
+
+        <!-- Main Content (Catalog with 12 cards) -->
+       
+
+
+
+       
+        
+        
+    </div>
+    
+     <script src="Photos/catalog.js"></script>
+    
+  <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>За нас</h3>
+                <p>Ние сме екип от козметички, посветени на предоставянето на висококачествени аксесоари за всеки клиент.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Връзки с нас</h3>
+                <ul>
+                    <li><a href="#">Контакт</a></li>
+                    <li><a href="#">Формуляр поправка на продукт</a></li>
+                    <li><a href="#">Формуляр връщане на продукт</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Последвайте ни</h3>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><img src="https://img.icons8.com/ios-filled/50/ffffff/facebook--v1.png" alt="Facebook Icon"></a>
+                    <a href="#" aria-label="Twitter"><img src="https://img.icons8.com/ios-filled/50/ffffff/twitter-squared.png" alt="Twitter Icon"></a>
+                    <a href="#" aria-label="Instagram"><img src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new.png" alt="Instagram Icon"></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Абонирай се за нюзлетъра</h3>
+                <form id="subscribe-form" class="subscribe-form">
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+                <p class="subscription-message" id="subscription-message"></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+       
+        </div>
+    </footer>
+
+    
+</body>
+</html>
